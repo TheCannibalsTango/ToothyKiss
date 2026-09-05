@@ -5,13 +5,12 @@
  '' I knw smthin yu dnt know!! ''
  
  
- Nasty dog for Alastor...
+ F/o; Alastor [ voidsharing ]
  
  
  Coffee lover,, Greek mythology lover,, dni; 18+
 
-   
- Low social anxiety // happily taken! <33 // if taking inspo pleeeaasseee ask,,
+ shy and probably wont say anything first // happily taken! <33 // if taking inspo pleeeaasseee ask,,
 
    
  Dont copy any ponies aswell,, plzplz!!
