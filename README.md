@@ -11,7 +11,7 @@
  Coffee lover,, Greek mythology lover,, dni; 18+
 
    
- Low social anxiety // single :( // if taking inspo pleeeaasseee ask,,
+ Low social anxiety // happily taken! <33 // if taking inspo pleeeaasseee ask,,
 
    
  Dont copy any ponies aswell,, plzplz!!
